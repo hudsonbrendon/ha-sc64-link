@@ -4,6 +4,12 @@
 
 # SummerCart64 Link for Home Assistant
 
+> **Retired.** The SC64 Link now speaks MQTT (firmware 0.9.0 and later), and with MQTT
+> discovery Home Assistant finds it through its own MQTT integration, with nothing to
+> install: see [MQTT in the SC64 Link's README](https://github.com/hudsonbrendon/sc64-link#mqtt).
+> This integration is no longer maintained and does not know about the Link's optional
+> password (firmware 0.10.0). The repository is kept, read-only, for reference.
+
 [![Tests](https://github.com/hudsonbrendon/ha-sc64-link/actions/workflows/tests.yml/badge.svg)](https://github.com/hudsonbrendon/ha-sc64-link/actions/workflows/tests.yml)
 [![Hassfest](https://github.com/hudsonbrendon/ha-sc64-link/actions/workflows/hassfest.yml/badge.svg)](https://github.com/hudsonbrendon/ha-sc64-link/actions/workflows/hassfest.yml)
 [![HACS](https://github.com/hudsonbrendon/ha-sc64-link/actions/workflows/validate.yml/badge.svg)](https://github.com/hudsonbrendon/ha-sc64-link/actions/workflows/validate.yml)
