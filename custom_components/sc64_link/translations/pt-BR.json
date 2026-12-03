@@ -1,0 +1,132 @@
+{
+  "config": {
+    "flow_title": "{name} ({host})",
+    "step": {
+      "user": {
+        "title": "SummerCart64 Link",
+        "description": "Endereço do SC64 Link na sua rede. Ele já precisa estar no Wi-Fi: a rede e a conta RetroAchievements são configuradas na página dele.",
+        "data": {
+          "host": "Endereço"
+        },
+        "data_description": {
+          "host": "Nome ou endereço IP, por exemplo sc64link.local."
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "SC64 Link encontrado",
+        "description": "Adicionar {name} em {host} ao Home Assistant?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Nenhum SC64 Link respondeu neste endereço."
+    },
+    "abort": {
+      "already_configured": "Este SC64 Link já está configurado.",
+      "cannot_connect": "Nenhum SC64 Link respondeu neste endereço."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "cartridge": {
+        "name": "Cartucho"
+      },
+      "playing": {
+        "name": "Jogando"
+      }
+    },
+    "button": {
+      "test_box": {
+        "name": "Mostrar caixa de teste na TV"
+      }
+    },
+    "event": {
+      "achievement": {
+        "name": "Conquista",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "unlocked": "Desbloqueada"
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "game_icon": {
+        "name": "Ícone do jogo"
+      },
+      "last_badge": {
+        "name": "Emblema da última conquista"
+      }
+    },
+    "notify": {
+      "tv": {
+        "name": "Caixa na TV"
+      }
+    },
+    "sensor": {
+      "account": {
+        "name": "Conta RetroAchievements"
+      },
+      "achievements_remaining": {
+        "name": "Conquistas restantes"
+      },
+      "achievements_total": {
+        "name": "Total de conquistas"
+      },
+      "achievements_unlocked": {
+        "name": "Conquistas desbloqueadas"
+      },
+      "activity": {
+        "name": "Atividade"
+      },
+      "cartridge_firmware": {
+        "name": "Firmware do cartucho"
+      },
+      "free_memory": {
+        "name": "Memória livre"
+      },
+      "game": {
+        "name": "Jogo"
+      },
+      "last_achievement": {
+        "name": "Última conquista"
+      },
+      "points": {
+        "name": "Pontos"
+      },
+      "progress": {
+        "name": "Progresso"
+      },
+      "restart_reason": {
+        "name": "Motivo do último reinício",
+        "state": {
+          "power_on": "Ligado na energia",
+          "external": "Pino de reset",
+          "software": "Software",
+          "crash": "Falha",
+          "watchdog": "Watchdog",
+          "deep_sleep": "Sono profundo",
+          "brownout": "Queda de tensão",
+          "other": "Outro"
+        }
+      },
+      "uptime": {
+        "name": "Ligado desde"
+      },
+      "wifi_signal": {
+        "name": "Sinal Wi-Fi"
+      }
+    },
+    "switch": {
+      "achievements": {
+        "name": "Conquistas"
+      }
+    },
+    "text": {
+      "label": {
+        "name": "Título da caixa"
+      }
+    }
+  }
+}

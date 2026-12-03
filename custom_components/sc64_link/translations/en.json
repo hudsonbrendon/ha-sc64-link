@@ -1,0 +1,132 @@
+{
+  "config": {
+    "flow_title": "{name} ({host})",
+    "step": {
+      "user": {
+        "title": "SummerCart64 Link",
+        "description": "Address of the SC64 Link on your network. It has to be on Wi-Fi already: its own page is where the network and the RetroAchievements account are set.",
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "Host name or IP address, for example sc64link.local."
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "SC64 Link found",
+        "description": "Add {name} at {host} to Home Assistant?"
+      }
+    },
+    "error": {
+      "cannot_connect": "No SC64 Link answered at this address."
+    },
+    "abort": {
+      "already_configured": "This SC64 Link is already configured.",
+      "cannot_connect": "No SC64 Link answered at this address."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "cartridge": {
+        "name": "Cartridge"
+      },
+      "playing": {
+        "name": "Playing"
+      }
+    },
+    "button": {
+      "test_box": {
+        "name": "Show test box on TV"
+      }
+    },
+    "event": {
+      "achievement": {
+        "name": "Achievement",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "unlocked": "Unlocked"
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "game_icon": {
+        "name": "Game icon"
+      },
+      "last_badge": {
+        "name": "Last achievement badge"
+      }
+    },
+    "notify": {
+      "tv": {
+        "name": "TV box"
+      }
+    },
+    "sensor": {
+      "account": {
+        "name": "RetroAchievements account"
+      },
+      "achievements_remaining": {
+        "name": "Achievements remaining"
+      },
+      "achievements_total": {
+        "name": "Achievements total"
+      },
+      "achievements_unlocked": {
+        "name": "Achievements unlocked"
+      },
+      "activity": {
+        "name": "Activity"
+      },
+      "cartridge_firmware": {
+        "name": "Cartridge firmware"
+      },
+      "free_memory": {
+        "name": "Free memory"
+      },
+      "game": {
+        "name": "Game"
+      },
+      "last_achievement": {
+        "name": "Last achievement"
+      },
+      "points": {
+        "name": "Points"
+      },
+      "progress": {
+        "name": "Progress"
+      },
+      "restart_reason": {
+        "name": "Last restart reason",
+        "state": {
+          "power_on": "Power on",
+          "external": "Reset pin",
+          "software": "Software",
+          "crash": "Crash",
+          "watchdog": "Watchdog",
+          "deep_sleep": "Deep sleep",
+          "brownout": "Brownout",
+          "other": "Other"
+        }
+      },
+      "uptime": {
+        "name": "Uptime"
+      },
+      "wifi_signal": {
+        "name": "Wi-Fi signal"
+      }
+    },
+    "switch": {
+      "achievements": {
+        "name": "Achievements"
+      }
+    },
+    "text": {
+      "label": {
+        "name": "Box headline"
+      }
+    }
+  }
+}

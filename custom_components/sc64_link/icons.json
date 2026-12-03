@@ -1,0 +1,75 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "playing": {
+        "default": "mdi:controller-off",
+        "state": {
+          "on": "mdi:controller"
+        }
+      }
+    },
+    "button": {
+      "test_box": {
+        "default": "mdi:television-shimmer"
+      }
+    },
+    "event": {
+      "achievement": {
+        "default": "mdi:trophy-award"
+      }
+    },
+    "notify": {
+      "tv": {
+        "default": "mdi:message-image-outline"
+      }
+    },
+    "sensor": {
+      "account": {
+        "default": "mdi:account-circle"
+      },
+      "achievements_remaining": {
+        "default": "mdi:trophy-broken"
+      },
+      "achievements_total": {
+        "default": "mdi:trophy-variant-outline"
+      },
+      "achievements_unlocked": {
+        "default": "mdi:trophy"
+      },
+      "activity": {
+        "default": "mdi:gamepad-variant-outline"
+      },
+      "cartridge_firmware": {
+        "default": "mdi:chip"
+      },
+      "game": {
+        "default": "mdi:nintendo-game-boy"
+      },
+      "last_achievement": {
+        "default": "mdi:trophy-award"
+      },
+      "points": {
+        "default": "mdi:star-four-points"
+      },
+      "progress": {
+        "default": "mdi:progress-star"
+      },
+      "restart_reason": {
+        "default": "mdi:restart-alert"
+      }
+    },
+    "switch": {
+      "achievements": {
+        "default": "mdi:trophy-outline",
+        "state": {
+          "on": "mdi:trophy"
+        }
+      }
+    },
+    "text": {
+      "label": {
+        "default": "mdi:format-title"
+      }
+    }
+  }
+}
